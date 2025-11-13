@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigiFlow Marketing - Digital Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo" onclick="pageManager.navigate('home')">Digi<span>Flow</span></div>
+      <ul class="nav-links">
+        <li><a href="#" onclick="pageManager.navigate('home'); return false;">Home</a></li>
+        <li><a href="#" onclick="pageManager.navigate('about'); return false;">About</a></li>
+        <li><a href="#" onclick="pageManager.navigate('services'); return false;">Services</a></li>
+        <li><a href="#" onclick="pageManager.navigate('blog'); return false;">Blog</a></li>
+      </ul>
+      <button class="menu-toggle">☰</button>
+    </nav>
+  </header>
+
+  <div id="app"></div>
+
+  <footer>
+    <p>&copy; 2025 DigiFlow Marketing. All rights reserved.</p>
+  </footer>
+
+  <script src="pages.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      pageManager.render();
+    });
+  </script>
+</body>
+</html>
